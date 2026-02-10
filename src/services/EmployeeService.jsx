@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:8083/api/employees";
+const BASE_URL = "http://localhost:8084/api/employees";
 
 export const getEmployees = () => axios.get(BASE_URL);
 export const getEmployeeById = (id) => axios.get(`${BASE_URL}/${id}`);
